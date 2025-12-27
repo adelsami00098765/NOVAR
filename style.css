@@ -1,0 +1,114 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #F8F7F4; /* فاتح */
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background: #111; /* داكن */
+    color: #fff;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    transition: background 0.3s, color 0.3s;
+}
+
+body.dark-mode .container { background: #222; }
+
+.header h1 { margin-bottom: 10px; font-size: 32px; color: #000; }
+body.dark-mode .header h1 { color: #fff; }
+
+/* بادجات */
+.badges { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 15px; }
+.badges span {
+    background: #C9A066; /* ذهبي الشعار */
+    color: #000;
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    transition: background 0.3s, color 0.3s;
+}
+body.dark-mode .badges span { background: #C9A066; color: #000; }
+
+/* شريط العروض */
+.marquee { overflow: hidden; background: #C9A066; border-radius: 10px; margin-bottom: 20px; transition: background 0.3s; }
+.marquee-content { white-space: nowrap; color: #000; padding: 10px; display: inline-block; animation: marquee 15s linear infinite; }
+@keyframes marquee { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+body.dark-mode .marquee { background: #4A4A4A; }
+body.dark-mode .marquee-content { color: #fff; }
+
+/* الروابط */
+.links a {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    text-decoration: none; padding: 14px; margin: 12px 0; border-radius: 12px;
+    font-size: 16px; font-weight: bold;
+    color: #fff;
+    transition: 0.3s, transform 0.3s;
+}
+.links a:hover { transform: scale(1.05); }
+
+/* أزرار حسب النظام */
+.links a.ios { background: #000; }
+.links a.android { background: #34a853; }
+.links a.cards { background: #C9A066; color: #000; }
+.links a.cards:hover { box-shadow: 0 0 15px rgba(201,160,102,0.6); }
+
+body.dark-mode .links a.ios { background: #222; color: #fff; }
+body.dark-mode .links a.android { background: #2e7d32; color: #fff; }
+body.dark-mode .links a.cards { background: #C9A066; color: #000; }
+
+/* الخطوات التوضيحية */
+.steps { margin: 20px 0; }
+.steps h2 { margin-bottom: 10px; color: #000; font-size: 18px; }
+body.dark-mode .steps h2 { color: #fff; }
+.step-list { display: flex; justify-content: space-between; background: #f1f5f9; padding: 12px; border-radius: 10px; transition: background 0.3s; }
+.step-list div { flex: 1; margin: 0 5px; padding: 8px 0; background: #fff; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); font-size: 14px; }
+body.dark-mode .step-list { background: #222; }
+body.dark-mode .step-list div { background: #333; color: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.3); }
+
+/* الإحصائيات */
+.stats { margin-top: 15px; display: flex; justify-content: space-between; font-size: 13px; color: #555; background: #f1f5f9; padding: 10px; border-radius: 10px; transition: background 0.3s, color 0.3s; }
+body.dark-mode .stats { background: #222; color: #fff; }
+
+/* روابط التواصل */
+.social { margin: 15px 0; display: flex; justify-content: center; gap: 15px; }
+.social a { font-size: 20px; color: #555; transition: 0.3s; }
+.social a:hover { color: #C9A066; }
+body.dark-mode .social a { color: #ccc; }
+
+/* Footer */
+.footer { margin-top: 15px; font-size: 12px; color: #888; }
+body.dark-mode .footer { color: #bbb; }
+
+/* زر التبديل */
+.toggle-mode { margin: 15px 0; }
+.toggle-mode button {
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #C9A066;
+    color: #000;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.toggle-mode button:hover { background: #b08f57; }
+body.dark-mode {
+    background: #111;
+    color: #fff;
+}
+ 
